@@ -5,13 +5,13 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 ## ダウンロード
 
-**[最新版をダウンロード（v0.20.2・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.20.2/HyperDiff.v0.20.2.7z)**
+**[最新版をダウンロード（v0.21.1・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.21.1/HyperDiff.v0.21.1.7z)**
 
-v0.20.2では、WordDiffの差分検出とPDFDiffの読み込みを改善し、ExcelDiffの比較元ファイルとDoclingMの既存出力を保護します。
+v0.21.1では、PDFDiffで改ページした本文や分割された表の対応付けを改善しました。DoclingMではDocling 2.157.0とDocling Parse 7.29.0を使用します。
 
-[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.20.2) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
+[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.21.1) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
 
-上の「最新版をダウンロード」から `HyperDiff.v0.20.2.7z` を取得し、フォルダーごと展開してください。
+上の「最新版をダウンロード」から `HyperDiff.v0.21.1.7z` を取得し、フォルダーごと展開してください。
 更新時はアーカイブをフォルダーごと展開し直してください。
 GitHubが自動生成する「Source code (zip / tar.gz)」にはアプリ本体は含まれません。
 
@@ -40,7 +40,7 @@ DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変
 - Wordの文書表示・画像付きレポートには[Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/)
 - DoclingMの初回セットアップ・モデル取得にはインターネット接続
 
-最上位フォルダーは `HyperDiff v0.20.2`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
+最上位フォルダーは `HyperDiff v0.21.1`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
 各アプリフォルダー内の `.exe` を起動してください。
 DoclingMは初回利用時に必要な依存ライブラリ・モデルを準備します。
 v0.17.7以前から更新する場合は、初回に実行環境を再セットアップします。Windowsのパス長制限がある場合は、DoclingMの配置先の絶対パスを105文字以下にしてください。
@@ -54,7 +54,7 @@ PDF比較は、同梱の「PDF比較ワークフロー.html」を参照してく
 Releaseに添付する `.sha256` と、以下のコマンドで得たハッシュ値を照合できます。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.20.2.7z'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.21.1.7z'
 ```
 
 ## 更新履歴
