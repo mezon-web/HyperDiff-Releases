@@ -5,13 +5,13 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 ## ダウンロード
 
-**[最新版をダウンロード（v0.22.0・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.22.0/HyperDiff.v0.22.0.7z)**
+**[最新版をダウンロード（v0.22.1・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.22.1/HyperDiff.v0.22.1.7z)**
 
-v0.22.0では、PDFDiffで改ページをまたぐ表や、行の分かれ方が変わった本文の対応付けを改善しました。DoclingMはDocling 2.158.0とDocling Parse 7.29.1を使用します。
+v0.22.1では、4アプリの「このアプリについて」のクレジット表記を更新しました。
 
-[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.22.0) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
+[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.22.1) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
 
-上の「最新版をダウンロード」から `HyperDiff.v0.22.0.7z` を取得し、フォルダーごと展開してください。
+上の「最新版をダウンロード」から `HyperDiff.v0.22.1.7z` を取得し、フォルダーごと展開してください。
 更新時はアーカイブをフォルダーごと展開し直してください。
 GitHubが自動生成する「Source code (zip / tar.gz)」にはアプリ本体は含まれません。
 
@@ -40,7 +40,7 @@ DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変
 - Wordの文書表示・画像付きレポートには[Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/)
 - DoclingMの初回セットアップ・モデル取得にはインターネット接続
 
-最上位フォルダーは `HyperDiff v0.22.0`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
+最上位フォルダーは `HyperDiff v0.22.1`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
 各アプリフォルダー内の `.exe` を起動してください。
 DoclingMは初回利用時に必要な依存ライブラリ・モデルを準備します。
 v0.17.7以前から更新する場合は、初回に実行環境を再セットアップします。Windowsのパス長制限がある場合は、DoclingMの配置先の絶対パスを105文字以下にしてください。
@@ -60,11 +60,13 @@ DoclingMで「見出し階層を推定」を旧版・新版ともにOFFにして
 Releaseに添付する `.sha256` と、以下のコマンドで得たハッシュ値を照合できます。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.22.0.7z'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.22.1.7z'
 ```
 
 ## 更新履歴
 
 各Releaseの説明と [CHANGELOG.md](CHANGELOG.md) を参照してください。
+
+開発・発行　Mezon-R　© 2026 Mezon-R
 
 <!-- 配布案内の更新手順: 実行用Assetは版番号付きのため、次回リリース公開時にREADME内のHyperDiff・Pdf2Excelそれぞれの版番号・直リンク・展開先名を新しいAssetに合わせて更新する。更新内容・過去バージョンへのリンクを残し、匿名のHEADリクエスト等で直リンクの到達先を確認する。GitHub Actionsは使用しない。 -->
