@@ -5,13 +5,15 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 ## ダウンロード
 
-**[最新版をダウンロード（v0.22.1・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.22.1/HyperDiff.v0.22.1.7z)**
+**[最新版をダウンロード（v0.22.2・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.22.2/HyperDiff.v0.22.2.7z)**
 
-v0.22.1では、4アプリの「このアプリについて」のクレジット表記を更新しました。
+ExcelDiffViewer・WordDiffViewer・PdfDiffViewer・DoclingMは、各EXEの隣にある `UserData` に設定と履歴を保存します。DoclingMの処理待ち一覧もここに保存します。
 
-[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.22.1) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
+書き込み可能な場所に展開してください。旧版の `UserSettings` と `runtime/batch-queue.json` は読み込み・移行・削除せず、初期状態で起動します。モデルの保存先は変わりません。今後の更新時に設定を引き継ぐには、各アプリを終了し、それぞれの `UserData` を対応する新しいEXEの隣にコピーしてください。
 
-上の「最新版をダウンロード」から `HyperDiff.v0.22.1.7z` を取得し、フォルダーごと展開してください。
+[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.22.2) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
+
+上の「最新版をダウンロード」から `HyperDiff.v0.22.2.7z` を取得し、フォルダーごと展開してください。
 更新時はアーカイブをフォルダーごと展開し直してください。
 GitHubが自動生成する「Source code (zip / tar.gz)」にはアプリ本体は含まれません。
 
@@ -40,7 +42,7 @@ DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変
 - Wordの文書表示・画像付きレポートには[Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/)
 - DoclingMの初回セットアップ・モデル取得にはインターネット接続
 
-最上位フォルダーは `HyperDiff v0.22.1`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
+最上位フォルダーは `HyperDiff v0.22.2`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
 各アプリフォルダー内の `.exe` を起動してください。
 DoclingMは初回利用時に必要な依存ライブラリ・モデルを準備します。
 v0.17.7以前から更新する場合は、初回に実行環境を再セットアップします。Windowsのパス長制限がある場合は、DoclingMの配置先の絶対パスを105文字以下にしてください。
@@ -53,14 +55,14 @@ PDF比較は、同梱の「PDF比較ワークフロー.html」を参照してく
 
 DoclingMで「見出し階層を推定」を旧版・新版ともにOFFにして変換することをおすすめします。両方をONにしても、改ページや書式の違いで同じ本文や表が別の見出しに属し、削除と追加に分かれて表示される場合があります。
 
-旧設定でONにしていた場合も、更新後は一度OFFになります。変換済みのJSONと登録済みのバッチは自動では変わりません。変更後の設定を既存のJSONに反映するには、元の文書を再変換してください。
+初期設定はOFFです。変換済みのJSONは自動では変わりません。変更後の設定を既存のJSONに反映するには、元の文書を再変換してください。
 
 ## ダウンロードの整合性確認
 
 Releaseに添付する `.sha256` と、以下のコマンドで得たハッシュ値を照合できます。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.22.1.7z'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.22.2.7z'
 ```
 
 ## 更新履歴

@@ -1,5 +1,11 @@
 # 更新履歴
 
+## v0.22.2 - 2026-12-13
+
+ExcelDiffViewer・WordDiffViewer・PdfDiffViewer・DoclingMは、各EXEの隣にある `UserData` に設定と履歴を保存します。DoclingMの処理待ち一覧もここに保存します。
+
+書き込み可能な場所に展開してください。旧版の `UserSettings` と `runtime/batch-queue.json` は読み込み・移行・削除せず、初期状態で起動します。モデルの保存先は変わりません。今後の更新時に設定を引き継ぐには、各アプリを終了し、それぞれの `UserData` を対応する新しいEXEの隣にコピーしてください。
+
 ## v0.22.1 - 2026-12-12
 
 - 4アプリの「このアプリについて」のクレジット表記を更新しました。
