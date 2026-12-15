@@ -5,17 +5,17 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 ## ダウンロード
 
-**[最新版をダウンロード（v0.23.0・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.23.0/HyperDiff.v0.23.0.7z)**
+**[最新版をダウンロード（v0.23.1・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.23.1/HyperDiff.v0.23.1.7z)**
 
 ExcelDiffViewer・WordDiffViewer・PdfDiffViewer・DoclingMは、各EXEの隣にある `UserData` に設定と履歴を保存します。DoclingMの処理待ち一覧もここに保存します。
 
 書き込み可能な場所に展開してください。旧版の `UserSettings` と `runtime/batch-queue.json` は読み込み・移行・削除せず、初期状態で起動します。モデルの保存先は変わりません。今後の更新時に設定を引き継ぐには、各アプリを終了し、それぞれの `UserData` を対応する新しいEXEの隣にコピーしてください。
 
-v0.23.0ではPDFの表で列ごとの値の変化を確認しやすくしました。DoclingMの新しい読み取り結果を使うには、新旧両方のPDFを再変換してください。
+v0.23.1では、PDFの改ページで分かれた段落や表、図の中の文字を比較するときに、同じ内容が差分として表示されるケースを減らしました。
 
-[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.23.0) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
+[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.23.1) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
 
-上の「最新版をダウンロード」から `HyperDiff.v0.23.0.7z` を取得し、フォルダーごと展開してください。
+上の「最新版をダウンロード」から `HyperDiff.v0.23.1.7z` を取得し、フォルダーごと展開してください。
 更新時はアーカイブをフォルダーごと展開し直してください。
 GitHubが自動生成する「Source code (zip / tar.gz)」にはアプリ本体は含まれません。
 
@@ -54,7 +54,7 @@ DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変
 - Wordの文書表示・画像付きレポートには[Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/)
 - DoclingMの初回セットアップ・モデル取得にはインターネット接続
 
-最上位フォルダーは `HyperDiff v0.23.0`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
+最上位フォルダーは `HyperDiff v0.23.1`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
 各アプリフォルダー内の `.exe` を起動してください。
 DoclingMは初回利用時に必要な依存ライブラリ・モデルを準備します。
 v0.17.7以前から更新する場合は、初回に実行環境を再セットアップします。Windowsのパス長制限がある場合は、DoclingMの配置先の絶対パスを105文字以下にしてください。
@@ -74,7 +74,7 @@ DoclingMで「見出し階層を推定」を旧版・新版ともにOFFにして
 Releaseに添付する `.sha256` と、以下のコマンドで得たハッシュ値を照合できます。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.23.0.7z'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.23.1.7z'
 ```
 
 ## 更新履歴
