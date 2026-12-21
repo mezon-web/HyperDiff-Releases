@@ -1,25 +1,22 @@
 # HyperDiff
 
 PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けのアプリセットです。
-このリポジトリでは、配布ファイルと利用案内を公開しています。
 
-## ダウンロード
+**[HyperDiffをダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.24.0/HyperDiff.v0.24.0.7z)**　｜　v0.24.0・Windows x64・7z・約42.2 MB
 
-**[最新版をダウンロード（v0.24.0・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.24.0/HyperDiff.v0.24.0.7z)**
+[起動方法](#必要環境と起動)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.24.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/HyperDiff-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.24.0/HyperDiff.v0.24.0.7z.sha256)
 
-[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.24.0) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
-
-上の「最新版をダウンロード」から `HyperDiff.v0.24.0.7z` を取得し、フォルダーごと展開してください。
-更新時はアーカイブをフォルダーごと展開し直してください。
+[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Wordの表示とDoclingMの初回準備には[追加の条件](#必要環境と起動)があります。
 
 ## Pdf2Excel（単独配布）
 
-DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変換する独立ツールです。
+DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変換する独立ツールです。HyperDiffのアーカイブには含まれません。
 
-- **[Pdf2Excelの最新版をダウンロード（v0.1.0・プレビュー版・Windows x64・ZIP）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip)**
-- [Pdf2Excelの更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/pdf2excel-v0.1.0) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
-- [使い方・必要環境](PDF2EXCEL.md) / [更新履歴](PDF2EXCEL_CHANGELOG.md)
-- Windows x64、.NET 10 Desktop Runtime（x64）が必要です。.NETは同梱していません。
+**[Pdf2Excelのプレビュー版をダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip)**　｜　v0.1.0・Windows x64・ZIP・約340 KB
+
+[使い方](PDF2EXCEL.md)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/pdf2excel-v0.1.0)　｜　[変更履歴](PDF2EXCEL_CHANGELOG.md)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip.sha256)
+
+[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) と変換元の画像付きJSONが必要です。HyperDiff・DoclingM・Python・AIモデルのインストールは不要です。
 
 ## 画面イメージ
 
@@ -43,9 +40,11 @@ DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変
 ## 必要環境と起動
 
 - Windows x64
-- [.NET 10 Windows Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)
+- [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)
 - Wordの文書表示・画像付きレポートには[Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/)
 - DoclingMの初回セットアップ・モデル取得にはインターネット接続
+
+`HyperDiff.v0.24.0.7z` を [7-Zip](https://www.7-zip.org/) などで書き込み可能な新しいフォルダーにすべて展開してください。
 
 最上位フォルダーは `HyperDiff v0.24.0`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
 各アプリフォルダー内の `.exe` を起動してください。
@@ -55,6 +54,12 @@ v0.17.7以前から更新する場合は、初回に実行環境を再セット�
 詳しい操作は各アプリのヘルプと同梱マニュアルを参照してください。
 PDF比較は、同梱の「PDF比較ワークフロー.html」を参照してください。
 比較とレポート生成にMicrosoft Excel本体は必要ありません。
+
+## 設定と更新
+
+v0.22.2以降は、4つのアプリがそれぞれのEXEの隣に `UserData` を作ります。設定・履歴・DoclingMの処理待ち一覧を引き継ぐには、全アプリを終了してから、各 `UserData` を対応する新版のEXEの隣にコピーしてください。
+
+以前の `UserSettings` と `runtime/batch-queue.json` は読み込みも自動移行も行いません。元のファイルは残り、モデルの保存先は変わりません。
 
 ## PDFの新旧比較をする方へ
 
@@ -70,10 +75,8 @@ Releaseに添付する `.sha256` と、以下のコマンドで得たハッシ�
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.24.0.7z'
 ```
 
-## 更新履歴
+## クレジット
 
-各Releaseの説明と [CHANGELOG.md](CHANGELOG.md) を参照してください。
-
-開発・発行　Mezon-R　© 2026 Mezon-R
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
 
 <!-- 配布案内の更新手順: 実行用Assetは版番号付きのため、次回リリース公開時にREADME内のHyperDiff・Pdf2Excelそれぞれの版番号・直リンク・展開先名を新しいAssetに合わせて更新する。更新内容・過去バージョンへのリンクを残し、匿名のHEADリクエスト等で直リンクの到達先を確認する。GitHub Actionsは使用しない。 -->
