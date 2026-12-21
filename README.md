@@ -7,17 +7,10 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 **[最新版をダウンロード（v0.24.0・Windows x64・7z）](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.24.0/HyperDiff.v0.24.0.7z)**
 
-ExcelDiffViewer・WordDiffViewer・PdfDiffViewer・DoclingMは、各EXEの隣にある `UserData` に設定と履歴を保存します。DoclingMの処理待ち一覧もここに保存します。
-
-書き込み可能な場所に展開してください。旧版の `UserSettings` と `runtime/batch-queue.json` は読み込み・移行・削除せず、初期状態で起動します。モデルの保存先は変わりません。今後の更新時に設定を引き継ぐには、各アプリを終了し、それぞれの `UserData` を対応する新しいEXEの隣にコピーしてください。
-
-v0.24.0では、ExcelDiffViewerで行や列の挿入と価格改訂が重なった表を比較しやすくしました。移動した可能性が高い行や列は、差分の詳細で相手の位置を確認できます。
-
 [更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.24.0) · [過去バージョン](https://github.com/mezon-web/HyperDiff-Releases/releases)
 
 上の「最新版をダウンロード」から `HyperDiff.v0.24.0.7z` を取得し、フォルダーごと展開してください。
 更新時はアーカイブをフォルダーごと展開し直してください。
-GitHubが自動生成する「Source code (zip / tar.gz)」にはアプリ本体は含まれません。
 
 ## Pdf2Excel（単独配布）
 
