@@ -4,6 +4,8 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 **[HyperDiffをダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.0/HyperDiff.v0.25.0.7z)**　｜　v0.25.0・Windows x64・7z・約42.2 MB
 
+**[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=SHlwZXJEaWZm)**　｜　絵文字だけでもうれしいです！
+
 [起動方法](#必要環境と起動)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.25.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/HyperDiff-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.0/HyperDiff.v0.25.0.7z.sha256)
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Wordの表示とDoclingMの初回準備には[追加の条件](#必要環境と起動)があります。
