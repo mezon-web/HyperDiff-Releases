@@ -2,9 +2,9 @@
 
 PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けのアプリセットです。
 
-**[HyperDiffをダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.0/HyperDiff.v0.25.0.7z)**　｜　v0.25.0・Windows x64・7z・約42.2 MB
+**[HyperDiffをダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.1/HyperDiff.v0.25.1.7z)**　｜　v0.25.1・Windows x64・7z・約42.2 MB
 
-<sup>[起動方法](#必要環境と起動)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.25.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/HyperDiff-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.0/HyperDiff.v0.25.0.7z.sha256)</sup>
+<sup>[起動方法](#必要環境と起動)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.25.1)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/HyperDiff-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.1/HyperDiff.v0.25.1.7z.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Wordの表示とDoclingMの初回準備には[追加の条件](#必要環境と起動)があります。
 
@@ -34,9 +34,9 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 - Wordの文書表示・画像付きレポートには[Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/)
 - DoclingMの初回セットアップ・モデル取得にはインターネット接続
 
-`HyperDiff.v0.25.0.7z` を [7-Zip](https://www.7-zip.org/) などで書き込み可能な新しいフォルダーにすべて展開してください。
+`HyperDiff.v0.25.1.7z` を [7-Zip](https://www.7-zip.org/) などで書き込み可能な新しいフォルダーにすべて展開してください。
 
-最上位フォルダーは `HyperDiff v0.25.0`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
+最上位フォルダーは `HyperDiff v0.25.1`、その中のアプリフォルダーは `ExcelDiffViewer`、`PdfDiffViewer`、`WordDiffViewer`、`DoclingM` です。
 各アプリフォルダー内の `.exe` を起動してください。
 DoclingMは初回利用時に必要な依存ライブラリ・モデルを準備します。
 v0.17.7以前から更新する場合は、初回に実行環境を再セットアップします。Windowsのパス長制限がある場合は、DoclingMの配置先の絶対パスを105文字以下にしてください。
@@ -64,7 +64,7 @@ PDFの上下範囲は、初期設定では文書ごとに自動判定します�
 Releaseに添付する `.sha256` と、以下のコマンドで得たハッシュ値を照合できます。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.25.0.7z'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.25.1.7z'
 ```
 
 ## Pdf2Excel（単独配布）
