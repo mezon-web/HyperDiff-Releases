@@ -14,7 +14,7 @@ DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変
 
 **[Pdf2Excelのプレビュー版をダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip)**　｜　v0.1.0・Windows x64・ZIP・約340 KB
 
-[使い方](PDF2EXCEL.md)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/pdf2excel-v0.1.0)　｜　[変更履歴](PDF2EXCEL_CHANGELOG.md)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip.sha256)
+<sup>[使い方](PDF2EXCEL.md)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/pdf2excel-v0.1.0)　｜　[変更履歴](PDF2EXCEL_CHANGELOG.md)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip.sha256)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) と変換元の画像付きJSONが必要です。HyperDiff・DoclingM・Python・AIモデルのインストールは不要です。
 
