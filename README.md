@@ -8,16 +8,6 @@ PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けの
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Wordの表示とDoclingMの初回準備には[追加の条件](#必要環境と起動)があります。
 
-## Pdf2Excel（単独配布）
-
-DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変換する独立ツールです。HyperDiffのアーカイブには含まれません。
-
-**[Pdf2Excelのプレビュー版をダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip)**　｜　v0.1.0・Windows x64・ZIP・約340 KB
-
-<sup>[使い方](PDF2EXCEL.md)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/pdf2excel-v0.1.0)　｜　[変更履歴](PDF2EXCEL_CHANGELOG.md)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip.sha256)</sup>
-
-[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) と変換元の画像付きJSONが必要です。HyperDiff・DoclingM・Python・AIモデルのインストールは不要です。
-
 ## 画面イメージ
 
 **PDFの比較**　架空の製品仕様書をテキストモードで比較した例です。削除したブロックは左に赤、追加したブロックは右に緑、変更した数値は左右にオレンジで表示されます。
@@ -76,6 +66,16 @@ Releaseに添付する `.sha256` と、以下のコマンドで得たハッシ�
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\HyperDiff.v0.25.0.7z'
 ```
+
+## Pdf2Excel（単独配布）
+
+DoclingMで作成した画像付きJSONを、段落や図表ごとのExcelに変換する独立ツールです。HyperDiffのアーカイブには含まれません。
+
+**[Pdf2Excelのプレビュー版をダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip)**　｜　v0.1.0・Windows x64・ZIP・約340 KB
+
+<sup>[使い方](PDF2EXCEL.md)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/pdf2excel-v0.1.0)　｜　[変更履歴](PDF2EXCEL_CHANGELOG.md)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/pdf2excel-v0.1.0/Pdf2Excel-v0.1.0.zip.sha256)</sup>
+
+[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) と変換元の画像付きJSONが必要です。HyperDiff・DoclingM・Python・AIモデルのインストールは不要です。
 
 ## クレジット
 
