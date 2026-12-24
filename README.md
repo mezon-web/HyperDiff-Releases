@@ -1,10 +1,10 @@
 # HyperDiff
 
+**[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=SHlwZXJEaWZm)**　｜　絵文字だけでもうれしいです！
+
 PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けのアプリセットです。
 
 **[HyperDiffをダウンロード](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.0/HyperDiff.v0.25.0.7z)**　｜　v0.25.0・Windows x64・7z・約42.2 MB
-
-**[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=SHlwZXJEaWZm)**　｜　絵文字だけでもうれしいです！
 
 [起動方法](#必要環境と起動)　｜　[更新内容](https://github.com/mezon-web/HyperDiff-Releases/releases/tag/v0.25.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/HyperDiff-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiff-Releases/releases/download/v0.25.0/HyperDiff.v0.25.0.7z.sha256)
 
