@@ -1,4 +1,4 @@
-# HyperDiff　[![👏 Web拍手を送る](images/webclap.svg)](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=SHlwZXJEaWZm)
+# HyperDiff　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=SHlwZXJEaWZm)</sup></sub>
 
 PDF・Word・Excelの差分確認と文書変換を行う、Windows x64向けのアプリセットです。
 
