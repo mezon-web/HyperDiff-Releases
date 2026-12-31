@@ -2,9 +2,9 @@
 
 新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できるWindows用の比較ツールです。
 
-**[HyperDiffRをダウンロード](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.0/HyperDiffR.v1.0.0.7z)**　｜　v1.0.0・Windows x64・7z・約36.4 MB
+**[HyperDiffRをダウンロード](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.1/HyperDiffR.v1.0.1.7z)**　｜　v1.0.1・Windows x64・7z・約36.4 MB
 
-[更新内容](https://github.com/mezon-web/HyperDiffR-Releases/releases/tag/v1.0.0)　｜　[変更履歴](CHANGELOG.md)　｜　[過去の配布ファイル](https://github.com/mezon-web/HyperDiffR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.0/HyperDiffR.v1.0.0.7z.sha256)
+[更新内容](https://github.com/mezon-web/HyperDiffR-Releases/releases/tag/v1.0.1)　｜　[変更履歴](CHANGELOG.md)　｜　[過去の配布ファイル](https://github.com/mezon-web/HyperDiffR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.1/HyperDiffR.v1.0.1.7z.sha256)
 
 ## 使い方
 
@@ -24,7 +24,9 @@
 
 ![PDFの比較例。応答時間が200 msから150 msに変わった箇所と表の変更を確認](images/pdf.png)
 
-スキャンした文書では「比較オプション」でOCR言語を選びます。本文と画像が混在するページで、画像の文字も読む場合は「画像内もOCR」をオンにします。OCRの誤読や複雑な表の読み取りにより、差分が正しく表示されないことがあります。重要な変更は原本でも確認してください。
+スキャンした文書では「比較オプション」でOCR言語を選びます。本文と画像が混在するページで、画像の文字も読む場合は「画像内もOCR」をオンにします。
+
+差分一覧に「OCR一致（要確認）」と表示されたら、その行を選び、原本の枠内にある数字や符号を見比べてください。読みが同じでも、文字の周囲に違いがあるか、原本画像の一致を確認できなかった箇所です。OCRの誤読や複雑な表の読み取りにより、差分が正しく表示されないことがあります。重要な変更は原本でも確認してください。
 
 ## ExcelDiff
 
