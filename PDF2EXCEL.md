@@ -1,5 +1,7 @@
 # Pdf2Excel
 
+このページは[単独プレビュー版 v0.1.0](https://github.com/mezon-web/HyperDiffR-Releases/releases/tag/pdf2excel-v0.1.0)の案内です。現在の配布先は [DoclingM + PDFDiff Classic](https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme) です。
+
 保存済みのDoclingDocument JSONから、本文・図表をまとめたExcelを作ります。
 Windows x64と.NET 10 Desktop Runtime（x64）で動作します。.NETは同梱していないため、事前にインストールしてください。
 
