@@ -6,13 +6,13 @@
 
 [更新内容](https://github.com/mezon-web/HyperDiffR-Releases/releases/tag/v1.0.0)　｜　[変更履歴](CHANGELOG.md)　｜　[過去の配布ファイル](https://github.com/mezon-web/HyperDiffR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.0/HyperDiffR.v1.0.0.7z.sha256)
 
-## ファイルを選んで比較する
+## 使い方
 
-1. 7zを新しい書き込み可能なフォルダーにすべて展開し、ファイルの種類に合うアプリを起動します。
+1. 書き込み可能な新しいフォルダーに7zの中身をすべて展開し、ファイル形式に対応するアプリを起動します。
 2. 「比較元」に旧版、「比較先」に新版を指定して「比較」を押します。ドラッグ＆ドロップでも指定できます。
-3. 差分一覧の項目を選ぶと、左右の該当箇所に移動します。「表示オプション」で強調方法や表示する差分を変えられます。
+3. 差分一覧で項目を選ぶと、左右の該当箇所に移動します。表示する差分や強調方法は「表示オプション」で変更できます。
 
-| アプリ | 対応ファイル | 起動するファイル |
+| アプリ | 対応形式 | 実行ファイル |
 | --- | --- | --- |
 | PDFDiff | PDF（スキャンを含む） | `PdfDiffViewer/PdfDiffViewer.exe` |
 | ExcelDiff | xlsx、xlsm、xls | `ExcelDiffViewer/ExcelDiffViewer.exe` |
@@ -20,7 +20,7 @@
 
 ## PDFDiff
 
-2つのPDFを直接開いて比較します。事前変換は不要です。図や写真は左右に並べたり、重ねて違いを確認したりできます。原本上の文字をドラッグしてコピーできます。
+PDFは事前変換なしで比較できます。図や写真は左右に並べるか、重ねて表示できます。原本上の文字をドラッグしてコピーできます。
 
 ![PDFの比較例。応答時間が200 msから150 msに変わった箇所と表の変更を確認](images/pdf.png)
 
@@ -38,7 +38,7 @@
 
 ![Wordの比較例。再送条件の文言と通信パラメーターの変更を確認](images/word.png)
 
-## 必要環境と起動
+## 動作環境
 
 - Windows x64、[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)
 - Wordの文書表示と画像付きレポートには [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/ja-jp/microsoft-edge/webview2/) が必要です。
