@@ -1,5 +1,12 @@
 # 更新履歴
 
+## v1.0.2
+
+### PDFDiff
+
+- 起動用のファイルを見つけやすくしました。展開直後の `PdfDiffViewer` フォルダーには、`PdfDiffViewer.exe`、`Manual.md`、`runtime` フォルダーの3項目だけが並びます。
+- 保存したJSONをコマンドで再比較する場合は、解析プログラムの指定を `.\engine` から `.\runtime\engine` に変更してください。
+
 ## v1.0.1
 
 ### PDFDiff
