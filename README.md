@@ -2,13 +2,13 @@
 
 新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できるWindows用の比較ツールです。
 
-**[HyperDiffRをダウンロード](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.2/HyperDiffR.v1.0.2.7z)**　｜　v1.0.2・Windows x64・7z・約36.4 MB
+**[HyperDiffRをダウンロード](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.3/HyperDiffR.v1.0.3.7z)**　｜　v1.0.3・Windows x64・7z・約36.7 MB
 
-[更新内容](https://github.com/mezon-web/HyperDiffR-Releases/releases/tag/v1.0.2)　｜　[変更履歴](CHANGELOG.md)　｜　[過去の配布ファイル](https://github.com/mezon-web/HyperDiffR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.2/HyperDiffR.v1.0.2.7z.sha256)
+[更新内容](https://github.com/mezon-web/HyperDiffR-Releases/releases/tag/v1.0.3)　｜　[変更履歴](CHANGELOG.md)　｜　[過去の配布ファイル](https://github.com/mezon-web/HyperDiffR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.3/HyperDiffR.v1.0.3.7z.sha256)
 
 ## 更新する方へ
 
-旧版に上書きすると、PDFDiffの古いDLLやフォルダーが残ります。新しいフォルダーに展開してください。設定や履歴を引き継ぐには、アプリを終了し、新版の初回起動前に旧版の `UserData` フォルダーをコピーします。コピー元とコピー先は、いずれも同じアプリのEXEがあるフォルダーです。
+新しいフォルダーに展開してください。v1.0.1以前のフォルダーに上書きすると、PDFDiffの古いDLLやフォルダーが残ります。設定や履歴を引き継ぐには、アプリを終了し、新版の初回起動前に旧版の `UserData` フォルダーをコピーします。コピー元とコピー先は、いずれも同じアプリのEXEがあるフォルダーです。
 
 ## 使い方
 
@@ -25,6 +25,12 @@
 ## PDFDiff
 
 PDFDiffを移動するときは、`runtime` を含めて `PdfDiffViewer` フォルダーごと移してください。
+
+文字のコピーが許可された暗号化PDFも比較できます。閲覧パスワードが必要な場合は、「比較」を押してから入力してください。新旧で同じパスワードを使うときは「両方に同じパスワードを使用する」を選びます。
+
+**保存時の注意**　Excelレポートや解析結果のJSONには、原本のパスワード保護が引き継がれません。保存先や共有先にご注意ください。
+
+「環境設定…」の「解析情報」で、表の区切りを判断しにくかったページを確認できます。数値がどの列に入っているか、原本と照らし合わせてください。
 
 図や写真は左右に並べるか、重ねて表示できます。原本上の文字をドラッグしてコピーできます。
 

@@ -1,16 +1,22 @@
-# HyperDiffR v1.0.2
+# HyperDiffR v1.0.3
 
-PDFDiffの起動用ファイルを見つけやすくしました。展開直後の `PdfDiffViewer` フォルダーは27項目から3項目になりました。
+PDFDiffで、文字のコピーが許可された暗号化PDFを比較できるようになりました。表の行や列が増えたときや、文章の折り返し位置が変わったときも、訂正箇所を追いやすくしました。
 
-- `PdfDiffViewer.exe` でPDFDiffを起動します。
-- `Manual.md` に操作方法をまとめています。
-- `runtime` フォルダーには比較に必要なファイルが入っています。移動するときは `PdfDiffViewer` フォルダーごと移してください。
+## パスワード付きPDFの比較
 
-保存したJSONをコマンドで再比較する場合は、`.\engine` を `.\runtime\engine` に変更してください。画面からの比較手順は変わりません。
+新旧の閲覧パスワードを1画面で入力できます。共通のパスワードも使えます。片方だけ間違えた場合は、そのPDFの分だけ入力し直せます。入力したパスワードは同じPDFを選択している間だけ使い、設定や履歴には保存しません。
+
+**保存時の注意**　Excelレポートや解析結果のJSONには、原本のパスワード保護が引き継がれません。閲覧パスワードが必要なPDFを含む場合は、保存のたびに確認画面が表示されます。
+
+## 表・本文・図の比較
+
+- 見出しだけに罫線がある表や、説明が複数行にわたる表で、数値の変更を列ごとに確認しやすくしました。区切りの判断が難しかったページは「環境設定…」の「解析情報」で確認できます。
+- 箇条書きの記号や見出しの折り返し位置が変わったときに、同じ文が削除と追加に分かれるケースを減らしました。
+- 図中の空の枠を図の差分にまとめるようにしました。まとめた枠の内訳は「選択差分」で確認できます。
 
 ## 更新する方へ
 
-旧版に上書きすると、PDFDiffの古いDLLやフォルダーが残ります。新しいフォルダーに展開してください。設定や履歴を引き継ぐには、アプリを終了し、新版の初回起動前に旧版の `UserData` フォルダーをコピーします。コピー元とコピー先は、いずれも同じアプリのEXEがあるフォルダーです。
+新しいフォルダーに展開してください。v1.0.1以前のフォルダーに上書きすると、PDFDiffの古いDLLやフォルダーが残ります。設定や履歴を引き継ぐには、アプリを終了し、新版の初回起動前に旧版の `UserData` フォルダーをコピーします。コピー元とコピー先は、いずれも同じアプリのEXEがあるフォルダーです。
 
 ## ダウンロード
 
@@ -18,6 +24,6 @@ ExcelDiff、WordDiff、PDFDiffの3アプリを同梱しています。
 
 Windows x64と.NET 10 Desktop Runtime x64が必要です。
 
-**[HyperDiffRをダウンロード](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.2/HyperDiffR.v1.0.2.7z)**　｜　v1.0.2・Windows x64・7z・約36.4 MB
+**[HyperDiffRをダウンロード](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.3/HyperDiffR.v1.0.3.7z)**　｜　v1.0.3・Windows x64・7z・約36.7 MB
 
-[使い方と必要環境](https://github.com/mezon-web/HyperDiffR-Releases#readme)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.2/HyperDiffR.v1.0.2.7z.sha256)
+[使い方と必要環境](https://github.com/mezon-web/HyperDiffR-Releases#readme)　｜　[SHA-256](https://github.com/mezon-web/HyperDiffR-Releases/releases/download/v1.0.3/HyperDiffR.v1.0.3.7z.sha256)
